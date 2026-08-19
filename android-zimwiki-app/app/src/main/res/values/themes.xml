@@ -1,0 +1,4 @@
+<resources>
+    <!-- Only used as the launch/background theme before Compose takes over the UI. -->
+    <style name="Theme.ZimTasks" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
